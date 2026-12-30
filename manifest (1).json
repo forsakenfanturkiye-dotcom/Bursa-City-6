@@ -1,0 +1,36 @@
+{
+ "id": "./",
+ "name": "Bursa City 6",
+ "short_name": "Bursa City",
+ "description": "Açık dünya sürüş ve hikaye oyunu",
+ "start_url": "./",
+ "scope": "./",
+ "display": "fullscreen",
+ "orientation": "any",
+ "background_color": "#0f1a17",
+ "theme_color": "#0f1a17",
+ "lang": "tr",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
